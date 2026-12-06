@@ -1,6 +1,6 @@
 # Python Tour
 
-This folder is a Python rewrite of my [Bash Tour](../../bash/bash_tour), a small collection of simple scripts I wrote while learning Bash scripting.
+This folder is a Python rewrite of my https://github.com/obvluuv-spec/bash_tour, a small collection of simple scripts I wrote while learning Bash scripting.
 
 I have already built these scripts in Bash. Now I am rewriting them in Python, one by one, to learn the language and compare the two approaches.
 
