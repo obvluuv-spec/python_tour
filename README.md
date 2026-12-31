@@ -1,23 +1,21 @@
 # Python Tour
 
-This folder is a Python rewrite of my https://github.com/obvluuv-spec/bash_tour, a small collection of simple scripts I wrote while learning Bash scripting.
+Python rewrite of my [Bash Tour](https://github.com/obvluuv-spec/bash_tour), a small collection of scripts I wrote while learning Bash. I'm rewriting them one by one to learn Python and compare both approaches.
 
-I have already built these scripts in Bash. Now I am rewriting them in Python, one by one, to learn the language and compare the two approaches.
+## Scripts
 
-## Original Bash Scripts
+| Bash          | Python        | Status  |
+|---------------|---------------|---------|
+| `cr_file.sh`  | `cr_file.py`  | done    |
+| `push_all.sh` | `push_all.py` | planned |
 
-- `cr_file.sh`: creates new empty files from the filenames passed as arguments, without overwriting existing ones.
-- `push_all.sh`: stages all changes, commits them with a given message and pushes them, asking for confirmation first.
+- **cr_file:** creates empty files from the filenames passed as arguments. Existing files keep their content.
+- **push_all:** stages all changes, commits them with a given message and pushes, asking for confirmation first.
 
-See the Bash Tour README for details on each script.
+## Usage
 
-## Python Scripts
+```bash
+python3 cr_file.py notes.txt todo.txt
+```
 
-| Bash original | Python version |
-|---------------|----------------|
-| `cr_file.sh`  | `cr_file.py`   |
-| `push_all.sh` | `push_all.py`  |
-
-## Status
-
-Work in progress. The Python versions are added over time.
+Requires Python 3.6+ and `touch` (Linux/macOS).
